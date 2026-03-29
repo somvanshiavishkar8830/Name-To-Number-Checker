@@ -1,0 +1,89 @@
+
+        body {
+            font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+            background-color: black;
+              /* background-image: url(./ship.jpg);  */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+        .t{
+          color: #2c3e50;  
+          background-color: transparent;
+          border: none;
+          display: inline-block;
+        }
+        .container {
+            background-color: aqua;
+            /* background-image: url(./ship.jpg); */
+            /* border-radius: 50px; */
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            /* padding: 30px; */
+            width: 500px;
+            text-align: center;
+         border-radius: 69px;
+        }
+        h1 {
+            color: #2c3e50;
+            margin-bottom: 20px;
+        }
+        input {
+            padding: 10px;
+            width: 80%;
+            border: 2px solid #ddd;
+            border-radius: 110rem;
+            font-size: 16px;
+            margin-bottom: 29px;
+        }
+        button {
+            background-color: blue;
+            color: white;
+            border: none;
+            padding: 10px 20px ;
+            border-radius: 50px;
+            cursor:help;
+            font-size: 16px;
+            transition: background-color 0.0s;
+        }
+        button:hover {
+     background-color:purple;
+        }
+        #result {
+            margin-top: 20px;
+            text-align: left;
+            padding: 15px;
+            background-color:green;
+            border-radius: 5px;
+            min-height: 100px;
+            display: none;
+            
+        }
+        .error {
+            color:red;
+            margin-top: 10px;
+            display: none;
+            font-size: large;
+        }
+        .char-value {
+            display: inline-block;
+            margin: 5px;
+            padding: 8px;
+            background-color: #eaf2f8;
+            border-radius: 5px;
+        }
+    /* .marquee-text{
+        
+        padding: 10px;
+        color: #2c3e50;
+        font-size: 15px;
+        background-color:pink;
+    } */
+
+    .footer{
+        font-weight: 100;
+        font-size: x-small;
+        color:crimson;
+    }
+    
